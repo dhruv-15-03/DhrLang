@@ -1,6 +1,5 @@
 package dhrlang.evm;
 
-import dhrlang.types.BlockchainTypes;
 
 import java.math.BigInteger;
 

@@ -2,7 +2,6 @@ package dhrlang.tools;
 
 import dhrlang.evm.EvmContractCompiler.ContractArtifact;
 
-import java.util.*;
 
 /**
  * Generates integration configs for external Ethereum development frameworks.

@@ -1,7 +1,6 @@
 package dhrlang.evm;
 
 import dhrlang.ast.*;
-import dhrlang.validation.StorageLayouter;
 import dhrlang.validation.StorageLayouter.ContractLayout;
 import dhrlang.validation.StorageLayouter.SlotInfo;
 

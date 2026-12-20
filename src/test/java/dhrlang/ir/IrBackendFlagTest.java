@@ -1,7 +1,6 @@
 package dhrlang.ir;
 
 import org.junit.jupiter.api.Test;
-import java.io.*;
 
 import static org.junit.jupiter.api.Assertions.*;
 

@@ -1,10 +1,8 @@
 package dhrlang.testing;
 
-import dhrlang.interpreter.Callable;
 import dhrlang.interpreter.Interpreter;
 import dhrlang.interpreter.NativeFunction;
 
-import java.math.BigInteger;
 import java.util.List;
 import java.util.Objects;
 

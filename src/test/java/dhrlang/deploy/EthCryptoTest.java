@@ -3,10 +3,7 @@ package dhrlang.deploy;
 import dhrlang.evm.FunctionSelector;
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.api.io.TempDir;
-
-import java.math.BigInteger;
 import java.nio.charset.StandardCharsets;
-import java.util.HexFormat;
 
 import static org.junit.jupiter.api.Assertions.*;
 

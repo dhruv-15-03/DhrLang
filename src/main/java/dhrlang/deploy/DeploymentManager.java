@@ -2,7 +2,6 @@ package dhrlang.deploy;
 
 import dhrlang.evm.EvmContractCompiler;
 import dhrlang.evm.EvmContractCompiler.ContractArtifact;
-import dhrlang.evm.FunctionSelector;
 
 import java.util.*;
 

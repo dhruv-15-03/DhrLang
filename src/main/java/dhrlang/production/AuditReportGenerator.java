@@ -1,13 +1,10 @@
 package dhrlang.production;
 
 import dhrlang.ast.*;
-import dhrlang.evm.EvmContractCompiler;
-import dhrlang.evm.EvmContractCompiler.ContractArtifact;
 import dhrlang.validation.ContractValidator;
 import dhrlang.validation.ContractValidator.ValidationError;
 import dhrlang.validation.StorageLayouter;
-import dhrlang.validation.StorageLayouter.ContractLayout;
-import dhrlang.validation.StorageLayouter.SlotInfo;
+
 
 import java.time.Instant;
 import java.time.ZoneOffset;

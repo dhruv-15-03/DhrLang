@@ -1,13 +1,11 @@
 package dhrlang.deploy;
 
-import dhrlang.evm.FunctionSelector;
 
 import java.io.*;
 import java.math.BigInteger;
 import java.net.HttpURLConnection;
 import java.net.URI;
 import java.nio.charset.StandardCharsets;
-import java.util.HexFormat;
 import java.util.concurrent.atomic.AtomicLong;
 
 /**

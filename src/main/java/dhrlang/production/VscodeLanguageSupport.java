@@ -1,7 +1,6 @@
 package dhrlang.production;
 
 import dhrlang.ast.*;
-import dhrlang.lexer.TokenType;
 
 import java.util.*;
 

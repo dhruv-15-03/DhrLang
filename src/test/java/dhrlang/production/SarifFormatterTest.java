@@ -6,7 +6,6 @@ import dhrlang.lexer.Lexer;
 import dhrlang.lexer.Token;
 import dhrlang.parser.Parser;
 import dhrlang.production.AuditReportGenerator.AuditReport;
-import dhrlang.production.AuditReportGenerator.Finding;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 

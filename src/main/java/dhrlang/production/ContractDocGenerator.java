@@ -3,8 +3,7 @@ package dhrlang.production;
 import dhrlang.ast.*;
 import dhrlang.evm.AbiGenerator;
 import dhrlang.validation.StorageLayouter;
-import dhrlang.validation.StorageLayouter.ContractLayout;
-import dhrlang.validation.StorageLayouter.SlotInfo;
+
 
 import java.util.*;
 

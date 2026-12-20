@@ -7,7 +7,6 @@ import dhrlang.error.SourceLocation;
 import dhrlang.lexer.TokenType;
 import dhrlang.interpreter.GenericTypeManager;
 import dhrlang.stdlib.NativeSignatures;
-import dhrlang.types.BlockchainTypes;
 import dhrlang.validation.ContractValidator;
 import dhrlang.validation.ViewPureChecker;
 import dhrlang.validation.StorageLayouter;

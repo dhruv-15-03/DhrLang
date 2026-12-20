@@ -2,8 +2,6 @@ package dhrlang.validation;
 
 import dhrlang.ast.*;
 import dhrlang.error.SourceLocation;
-import dhrlang.lexer.*;
-import dhrlang.error.ErrorCode;
 import dhrlang.error.ErrorReporter;
 
 import java.util.*;

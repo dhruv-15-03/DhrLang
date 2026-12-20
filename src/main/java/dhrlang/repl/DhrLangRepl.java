@@ -2,18 +2,14 @@ package dhrlang.repl;
 
 import dhrlang.ast.*;
 import dhrlang.error.ErrorReporter;
-import dhrlang.eval.Evaluator;
-import dhrlang.interpreter.Environment;
 import dhrlang.interpreter.Interpreter;
 import dhrlang.lexer.Lexer;
 import dhrlang.lexer.Token;
 import dhrlang.parser.Parser;
-import dhrlang.typechecker.TypeChecker;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
 import java.io.PrintStream;
-import java.util.ArrayList;
 import java.util.List;
 
 /**
